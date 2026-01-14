@@ -1,471 +1,263 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Alaa Mohamed - Frontend Developer</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
 
-        body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            line-height: 1.6;
-            color: #333;
-        }
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Alaa Mohamed | Frontend Developer</title>
+        <!-- Font Awesome -->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+        <!-- Google Fonts -->
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+                       rel="stylesheet">
+        <!-- Custom CSS -->
+        <link rel="stylesheet" href="style.css">
+    </head>
 
-        /* Header / Hero Section */
-        header {
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            color: white;
-            padding: 100px 20px;
-            text-align: center;
-        }
+    <body>
 
-        header h1 {
-            font-size: 3rem;
-            margin-bottom: 10px;
-            animation: fadeInDown 1s;
-        }
-
-        header p {
-            font-size: 1.3rem;
-            margin-bottom: 30px;
-        }
-
-        .social-links {
-            display: flex;
-            gap: 20px;
-            justify-content: center;
-            margin-top: 20px;
-        }
-
-        .social-links a {
-            color: white;
-            font-size: 1.5rem;
-            transition: transform 0.3s;
-        }
-
-        .social-links a:hover {
-            transform: scale(1.2);
-        }
-
-        /* Container */
-        .container {
-            max-width: 1200px;
-            margin: 0 auto;
-            padding: 60px 20px;
-        }
-
-        /* About Section */
-        .about {
-            background: #f8f9fa;
-            padding: 60px 20px;
-        }
-
-        .about h2 {
-            text-align: center;
-            font-size: 2.5rem;
-            margin-bottom: 30px;
-            color: #667eea;
-        }
-
-        .about p {
-            max-width: 800px;
-            margin: 0 auto;
-            font-size: 1.1rem;
-            text-align: center;
-            line-height: 1.8;
-        }
-
-        /* Skills Section */
-        .skills {
-            padding: 60px 20px;
-        }
-
-        .skills h2 {
-            text-align: center;
-            font-size: 2.5rem;
-            margin-bottom: 40px;
-            color: #667eea;
-        }
-
-        .skills-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 30px;
-            max-width: 1000px;
-            margin: 0 auto;
-        }
-
-        .skill-card {
-            background: white;
-            padding: 30px;
-            border-radius: 10px;
-            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
-            transition: transform 0.3s;
-        }
-
-        .skill-card:hover {
-            transform: translateY(-10px);
-        }
-
-        .skill-card i {
-            font-size: 3rem;
-            color: #667eea;
-            margin-bottom: 15px;
-        }
-
-        .skill-card h3 {
-            margin-bottom: 10px;
-            color: #333;
-        }
-
-        /* Projects Section */
-        .projects {
-            background: #f8f9fa;
-            padding: 60px 20px;
-        }
-
-        .projects h2 {
-            text-align: center;
-            font-size: 2.5rem;
-            margin-bottom: 40px;
-            color: #667eea;
-        }
-
-        .projects-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 30px;
-            max-width: 1200px;
-            margin: 0 auto;
-        }
-
-        .project-card {
-            background: white;
-            border-radius: 10px;
-            overflow: hidden;
-            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
-            transition: transform 0.3s;
-        }
-
-        .project-card:hover {
-            transform: translateY(-10px);
-        }
-
-        .project-header {
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            color: white;
-            padding: 20px;
-        }
-
-        .project-header h3 {
-            font-size: 1.3rem;
-            margin-bottom: 5px;
-        }
-
-        .project-header p {
-            font-size: 0.9rem;
-            opacity: 0.9;
-        }
-
-        .project-body {
-            padding: 20px;
-        }
-
-        .project-body ul {
-            list-style: none;
-            margin-bottom: 15px;
-        }
-
-        .project-body li {
-            padding: 5px 0;
-            padding-left: 20px;
-            position: relative;
-        }
-
-        .project-body li::before {
-            content: "✓";
-            position: absolute;
-            left: 0;
-            color: #667eea;
-            font-weight: bold;
-        }
-
-        .project-link {
-            display: inline-block;
-            padding: 10px 20px;
-            background: #667eea;
-            color: white;
-            text-decoration: none;
-            border-radius: 5px;
-            transition: background 0.3s;
-        }
-
-        .project-link:hover {
-            background: #764ba2;
-        }
-
-        /* Contact Section */
-        .contact {
-            padding: 60px 20px;
-            text-align: center;
-        }
-
-        .contact h2 {
-            font-size: 2.5rem;
-            margin-bottom: 20px;
-            color: #667eea;
-        }
-
-        .contact p {
-            font-size: 1.2rem;
-            margin-bottom: 30px;
-        }
-
-        .contact-info {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 30px;
-            justify-content: center;
-            margin-top: 30px;
-        }
-
-        .contact-item {
-            display: flex;
-            align-items: center;
-            gap: 10px;
-        }
-
-        .contact-item i {
-            font-size: 1.5rem;
-            color: #667eea;
-        }
-
-        /* Footer */
-        footer {
-            background: #333;
-            color: white;
-            text-align: center;
-            padding: 20px;
-        }
-
-        /* Animation */
-        @keyframes fadeInDown {
-            from {
-                opacity: 0;
-                transform: translateY(-30px);
-            }
-            to {
-                opacity: 1;
-                transform: translateY(0);
-            }
-        }
-
-        /* Responsive */
-        @media (max-width: 768px) {
-            header h1 {
-                font-size: 2rem;
-            }
-            header p {
-                font-size: 1rem;
-            }
-        }
-
-
-    </style>
-</head>
-<body>
-    <!-- Header -->
-    <header>
-        <h1>Alaa Mohamed</h1>
-        <p>Frontend Developer | Junior Backend (Django)</p>
-        <p>Building responsive, user-focused web experiences</p>
-        <div class="social-links">
-            <a href="https://github.com/Alaamohamed2002" target="_blank"><i class="fab fa-github"></i>Github</a>
-            <a href="https://linkedin.com/in/alaa-mohamed-8326a72a6" target="_blank"><i class="fab fa-linkedin"></i>Linkedin</a>
-            <a href="mailto:alaamohamed19072002@gmail.com"><i class="fas fa-envelope"></i>Email</a>
-        </div>
-    </header>
-
-    <!-- About Section -->
-    <section class="about">
-        <div class="container">
-            <h2>About Me</h2>
-            <p>
-                I'm a passionate Junior Frontend Developer from Assuit, Egypt, with a strong foundation in building clean, 
-                responsive web interfaces using HTML5 and CSS3. Through my graduation project, I gained solid backend 
-                experience with Django and REST APIs. I love creating user-focused designs and writing structured, 
-                maintainable code. I'm a fast learner who thrives in team environments and is always eager to tackle 
-                new challenges.
-            </p>
-        </div>
-    </section>
-
-    <!-- Skills Section -->
-    <section class="skills">
-        <div class="container">
-            <h2>My Skills</h2>
-            <div class="skills-grid">
-                <div class="skill-card">
-                    <i class="fab fa-html5"></i>
-                    <h3>Frontend Development</h3>
-                    <p>HTML5, CSS3, Responsive Design, Flexbox, Grid, Font Awesome</p>
-                </div>
-                <div class="skill-card">
-                    <i class="fab fa-python"></i>
-                    <h3>Backend Development</h3>
-                    <p>Django, Django REST Framework, REST APIs, MVC Architecture</p>
-                </div>
-                <div class="skill-card">
-                    <i class="fas fa-tools"></i>
-                    <h3>Tools & Workflow</h3>
-                    <p>Git, GitHub, VS Code, Authentication, Database Design</p>
-                </div>
-                <div class="skill-card">
-                    <i class="fas fa-brain"></i>
-                    <h3>Soft Skills</h3>
-                    <p>Problem Solving, Teamwork, Communication, Fast Learning, Attention to Detail</p>
+        <!-- Navigation -->
+        <nav class="navbar">
+            <div class="container">
+                <a href="#" class="logo">AM.</a>
+                <div class="nav-links">
+                    <a href="#about">About</a>
+                    <a href="#skills">Skills</a>
+                    <a href="#projects">Projects</a>
+                    <a href="#contact">Contact</a>
                 </div>
             </div>
-        </div>
-    </section>
+        </nav>
 
-    <!-- Projects Section -->
-    <section class="projects">
-        <div class="container">
-            <h2>My Projects</h2>
-            <div class="projects-grid">
-                <!-- Brain Scan Hub -->
-                <div class="project-card">
-                    <div class="project-header">
-                        <h3>Brain Scan Hub</h3>
-                        <p>Graduation Project - Backend Developer</p>
-                    </div>
-                    <div class="project-body">
-                        <ul>
-                            <li>Built backend APIs with Django REST Framework</li>
-                            <li>Implemented authentication & role-based access</li>
-                            <li>Integrated MRI image upload & processing</li>
-                            <li>Collaborated with frontend and AI teams</li>
-                        </ul>
-                        <a href="https://github.com/deiaamohamed/Brain-Scan-Hub" target="_blank" class="project-link">
-                            <i class="fab fa-github"></i> View on GitHub
-                        </a>
-                    </div>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container hero-content">
+                <span class="hero-subtitle">👋 Hello, I'm Alaa Mohamed</span>
+                <h1>Building Digital Experiences That Matter</h1>
+                <p>Frontend Developer specializing in responsive, user-centric web applications with a background in
+                    Django backend development.</p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">View My Work</a>
+                    <a href="#contact" class="btn btn-outline">Contact Me</a>
                 </div>
+            </div>
+        </section>
 
-                <!-- Admin Dashboard -->
-                <div class="project-card">
-                    <div class="project-header">
-                        <h3>Admin Dashboard UI</h3>
-                        <p>Frontend Project</p>
-                    </div>
-                    <div class="project-body">
-                        <ul>
-                            <li>Responsive admin dashboard layout</li>
-                            <li>Sidebar navigation, cards, tables</li>
-                            <li>Clean layout with reusable CSS</li>
-                            <li>Modern UI components</li>
-                        </ul>
-                        <a href="https://github.com/Alaamohamed2002/Frontend-Projects" target="_blank" class="project-link">
-                            <i class="fab fa-github"></i> View on GitHub
-                        </a>
-                    </div>
+        <!-- About Section -->
+        <section id="about" class="about section-padding">
+            <div class="container">
+                <h2 class="section-title">About Me</h2>
+                <div class="about-content">
+                    <p class="about-text">
+                        I'm a passionate Junior Frontend Developer from Assuit, Egypt. My journey involves creating
+                        clean, efficient, and responsive web interfaces.
+                        Beyond just the frontend, I have solid backend experience with Django and REST APIs from my
+                        graduation project, giving me a full-stack perspective.
+                    </p>
+                    <p class="about-text">
+                        I thrive in collaborative environments, love solving complex problems, and constantly push
+                        myself to learn the latest technologies in the web ecosystem.
+                    </p>
                 </div>
+            </div>
+        </section>
 
-                <!-- AlAhly Club Website -->
-                <div class="project-card">
-                    <div class="project-header">
-                        <h3>AlAhly Club Website</h3>
-                        <p>Frontend Project</p>
+        <!-- Skills Section -->
+        <section id="skills" class="skills section-padding">
+            <div class="container">
+                <h2 class="section-title">Technical Skills</h2>
+                <div class="skills-grid">
+                    <!-- Frontend -->
+                    <div class="skill-card">
+                        <i class="fab fa-html5 skill-icon"></i>
+                        <h3>Frontend</h3>
+                        <div class="skill-list">
+                            <span class="tag">HTML5</span>
+                            <span class="tag">CSS3</span>
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">Bootstrap</span>
+                            <span class="tag">Responsive Design</span>
+                        </div>
                     </div>
-                    <div class="project-body">
-                        <ul>
-                            <li>Fully responsive website layout</li>
-                            <li>Modern UI sections</li>
-                            <li>Structured styling approach</li>
-                            <li>Clean HTML & CSS architecture</li>
-                        </ul>
-                        <a href="https://github.com/Alaamohamed2002/Frontend-Projects" target="_blank" class="project-link">
-                            <i class="fab fa-github"></i> View on GitHub
-                        </a>
-                    </div>
-                </div>
 
-                <!-- BlueTech -->
-                <div class="project-card">
-                    <div class="project-header">
-                        <h3>BlueTech Company Website</h3>
-                        <p>Frontend Project</p>
+                    <!-- Backend -->
+                    <div class="skill-card">
+                        <i class="fab fa-python skill-icon"></i>
+                        <h3>Backend</h3>
+                        <div class="skill-list">
+                            <span class="tag">Python</span>
+                            <span class="tag">Django</span>
+                            <span class="tag">REST API</span>
+                        </div>
                     </div>
-                    <div class="project-body">
-                        <ul>
-                            <li>Professional company landing page</li>
-                            <li>Responsive layout structure</li>
-                            <li>Business-focused design</li>
-                            <li>Modern web standards</li>
-                        </ul>
-                        <a href="https://github.com/Alaamohamed2002/Frontend-Projects" target="_blank" class="project-link">
-                            <i class="fab fa-github"></i> View on GitHub
-                        </a>
-                    </div>
-                </div>
 
-                <!-- Additional Projects -->
-                <div class="project-card">
-                    <div class="project-header">
-                        <h3>More Projects</h3>
-                        <p>Frontend Templates & Practice</p>
-                    </div>
-                    <div class="project-body">
-                        <ul>
-                            <li>Kasper Template</li>
-                            <li>Leon Template</li>
-                            <li>Multiple UI practice projects</li>
-                            <li>Ongoing learning exercises</li>
-                        </ul>
-                        <a href="https://github.com/Alaamohamed2002/Frontend-Projects" target="_blank" class="project-link">
-                            <i class="fab fa-github"></i> View Repository
-                        </a>
+                    <!-- Tools -->
+                    <div class="skill-card">
+                        <i class="fas fa-tools skill-icon"></i>
+                        <h3>Tools & Others</h3>
+                        <div class="skill-list">
+                            <span class="tag">Git & GitHub</span>
+                            <span class="tag">VS Code</span>
+                            <span class="tag">Teamwork</span>
+                        </div>
                     </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Contact Section -->
-    <section class="contact">
-        <div class="container">
-            <h2>Get In Touch</h2>
-            <p>I'm always open to new opportunities and collaborations!</p>
-            <div class="contact-info">
-                <div class="contact-item">
-                    <i class="fas fa-map-marker-alt"></i>
-                    <span>Assuit, Egypt</span>
+        <!-- Projects Section -->
+        <section id="projects" class="projects section-padding">
+            <div class="container">
+                <h2 class="section-title">Featured Projects</h2>
+                <div class="projects-grid">
+
+                    <!-- Brain Scan Hub -->
+                    <div class="project-card">
+                        <div class="project-header">
+                            <h3>Brain Scan Hub</h3>
+                            <span style="font-size: 0.85rem; opacity: 0.9;">Graduation Project</span>
+                        </div>
+                        <div class="project-body">
+                            <ul class="project-features">
+                                <li>Django Backend implementation</li>
+                                <li>MRI Image Upload & Processing</li>
+                                <li>Secure User Authentication</li>
+                                <li>Role-based Access Control</li>
+                            </ul>
+                            <a href="https://github.com/deiaamohamed/Brain-Scan-Hub" target="_blank"
+                                           class="project-link">
+                                <i class="fab fa-github"></i> View Code
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Admin Dashboard -->
+                    <div class="project-card">
+                        <div class="project-header">
+                            <h3>Admin Dashboard UI</h3>
+                            <span style="font-size: 0.85rem; opacity: 0.9;">Frontend UI Kit</span>
+                        </div>
+                        <div class="project-body">
+                            <ul class="project-features">
+                                <li>Responsive Grid Layout</li>
+                                <li>Data Tables & Charts Styling</li>
+                                <li>Sidebar Navigation</li>
+                                <li>Modern Clean Aesthetics</li>
+                            </ul>
+                            <a href="https://github.com/Alaamohamed2002/Frontend-Projects/tree/main/Alaa-DASH" target="_blank"
+                                           class="project-link">
+                                <i class="fab fa-github"></i> View Code
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- AlAhly Club -->
+                    <div class="project-card">
+                        <div class="project-header">
+                            <h3>AlAhly Club Website</h3>
+                            <span style="font-size: 0.85rem; opacity: 0.9;">Fan Site Mockup</span>
+                        </div>
+                        <div class="project-body">
+                            <ul class="project-features">
+                                <li>Complex CSS Animations</li>
+                                <li>Responsive Media Queries</li>
+                                <li>Sport-themed Design System</li>
+                                <li>Interactive Galleries</li>
+                            </ul>
+                            <a href="https://github.com/Alaamohamed2002/Frontend-Projects/tree/main/AlahlyWebsiteTest" target="_blank"
+                                           class="project-link">
+                                <i class="fab fa-github"></i> View Code
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- BlueTech -->
+                    <div class="project-card">
+                        <div class="project-header">
+                            <h3>BlueTech Landing Page</h3>
+                            <span style="font-size: 0.85rem; opacity: 0.9;">Business Template</span>
+                        </div>
+                        <div class="project-body">
+                            <ul class="project-features">
+                                <li>Conversion-Focused Layout</li>
+                                <li>Professional Color Scheme</li>
+                                <li>Service Cards & Pricing</li>
+                                <li>Semantic HTML5 Structure</li>
+                            </ul>
+                            <a href="https://github.com/Alaamohamed2002/Frontend-Projects/tree/main/BlueTech" target="_blank"
+                                           class="project-link">
+                                <i class="fab fa-github"></i> View Code
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-header">
+                            <h3>More Projects</h3>
+                            <span style="font-size: 0.85rem; opacity: 0.9;">Frontend Templates & Practice</span>
+                        </div>
+                        <div class="project-body">
+                            <ul class="project-features">
+                                <li>Kasper Template</li>
+                                <li>leon Template</li>
+                                <li>>Multiple UI practice projects</li>
+                                <li>Ongoing learning exercises</li>
+                            </ul>
+                            <a href="https://github.com/Alaamohamed2002/Frontend-Projects" target="_blank"
+                                           class="project-link">
+                                <i class="fab fa-github"></i> View Code
+                            </a>
+                        </div>
+                    </div>
+
                 </div>
-                <div class="contact-item">
-                    <i class="fas fa-phone"></i>
-                    <span>+201553855203</span>
-                </div>
-                <div class="contact-item">
-                    <i class="fas fa-envelope"></i>
-                    <a href="mailto:alaamohamed19072002@gmail.com" style="color: #333; text-decoration: none;">
-                        alaamohamed19072002@gmail.com
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact section-padding">
+            <div class="container">
+                <h2 class="section-title">Get In Touch</h2>
+                <div class="contact-container">
+                    <div class="contact-item">
+                        <div class="contact-icon-box">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <h4>Location</h4>
+                        <p>Assuit, Egypt</p>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon-box">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <h4>Phone</h4>
+                        <p>+20 155 385 5203</p>
+                    </div>
+
+                    <a href="mailto:alaamohamed19072002@gmail.com" class="contact-item" style="color: inherit;">
+                        <div class="contact-icon-box">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <h4>Email</h4>
+                        <p>alaamohamed19072002@gmail.com</p>
                     </a>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Footer -->
-    <footer>
-        <p>&copy; 2026 Alaa Mohamed. All rights reserved.</p>
-    </footer>
-</body>
+        <!-- Footer -->
+        <footer>
+            <div class="container">
+                <div class="footer-socials">
+                    <a href="https://github.com/Alaamohamed2002" target="_blank"><i class="fab fa-github"></i></a>
+                    <a href="https://linkedin.com/in/alaa-mohamed-8326a72a6" target="_blank"><i
+                                       class="fab fa-linkedin"></i></a>
+                    <a href="mailto:alaamohamed19072002@gmail.com"><i class="fas fa-envelope"></i></a>
+                </div>
+                <p>&copy; 2026 Alaa Mohamed. All rights reserved.</p>
+            </div>
+        </footer>
+
+    </body>
+
 </html>
